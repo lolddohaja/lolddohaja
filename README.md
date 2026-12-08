@@ -1,43 +1,62 @@
 # Hi there, I'm Gibeom Ryu 👋
 
-## 🛠️ About Me
-Embedded software engineer at **Seronics** R&D, building smart-home devices for apartment complexes —
-kitchen TVs, bathroom phones, door phones and BLE door-lock modules that talk to the home network (wall pad).
-I take products from firmware and UI development through mass production, and keep them running in the field afterwards.
+Embedded software engineer building **smart-home devices** — from board bring-up and firmware to UI, mass production and field maintenance.
+Previously a **robotics engineer** working on autonomous robots with ROS/ROS2.
 
-Previously a **Robotics Engineer** at Zetabank, working on autonomous indoor/outdoor robots with ROS/ROS2.
+## 🧰 Skills
 
-## 🔭 What I'm working on (2026)
+**Languages**
 
-### 📺 Kitchen TV line — *in production*
-- **Android Kitchen TV** (Amlogic T965D4 · AOSP 11)
-  - Field issue response, platform-level maintenance (suspend/resume, audio, DTV), and managing brand/integrator variants in one tree.
-- **Kitchen TV** (MStar MSD3553)
-  - Variant firmware builds and releases; in-house reproduction of field broadcast issues with test streams and RF equipment.
-- **Sero Voice Assistant** — *in operation*
-  - Replaced a discontinued third-party voice SDK with a self-hosted voice AI: on-prem GPU server (STT · TTS · LLM), intent/response server, and the Android client app.
+![C](https://img.shields.io/badge/C-00599C?style=flat-square&logo=c&logoColor=white)
+![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Shell](https://img.shields.io/badge/Shell-4EAA25?style=flat-square&logo=gnubash&logoColor=white)
 
-### 🚪 Entrance & home-network devices
-- **Bathroom Phone** (8-bit MCU) — *in production*
-  - Firmware variants per wall-pad vendor (RS-485), build automation, PC wall-pad simulator, on-site call-audio tuning.
-- **Dual-view Door Phone · Door-front Security Module** (AllWinner T113 · Tina Linux) — *in development*
-  - Camera capture, video composition, and simultaneous output to the wall pad and a local LCD with touch UI.
-- **Door-lock BLE Module** (PHY6222) — *in development*
-  - Implementing the agreed BLE interface spec in firmware, plus update tools, RF measurement app and range/antenna testing.
-- **Life-info Display** (AllWinner T113 · LVGL) — *in development*
-  - Firmware & UI, motion-triggered recording/playback, stability hardening, automated remote regression/soak testing, mass-production prep.
+**Platforms & OS**
 
-## 🧰 Tech
-`C` `C++` `Embedded Linux (Tina/OpenWrt)` `Android (AOSP)` `LVGL` `BLE` `RS-485`
-`Python` `ROS/ROS2` `LLM / STT / TTS serving`
+![Android](https://img.shields.io/badge/Android_(AOSP)-3DDC84?style=flat-square&logo=android&logoColor=white)
+![Embedded Linux](https://img.shields.io/badge/Embedded_Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
+![OpenWrt](https://img.shields.io/badge/OpenWrt-00B5E2?style=flat-square&logo=openwrt&logoColor=white)
+![MCU](https://img.shields.io/badge/MCU_Firmware-555555?style=flat-square&logo=arm&logoColor=white)
+![Raspberry Pi](https://img.shields.io/badge/Raspberry_Pi-A22846?style=flat-square&logo=raspberrypi&logoColor=white)
+![Jetson](https://img.shields.io/badge/NVIDIA_Jetson-76B900?style=flat-square&logo=nvidia&logoColor=white)
 
-## 🤖 Previously — Robotics (Zetabank, 2021 – 2024)
-- **Outdoor Robot** — autonomous navigation and fleet management with OpenRMF
-- **Education Robots V1/V2** — Jetson Nano / Raspberry Pi, ROS → ROS2 migration, Nav2 with LiDAR
-- **Drone** — camera-based gesture recognition, real-time streaming, MAVLink
-- **Disinfection Robot · Service Robot** — indoor autonomous navigation and environmental sensing
-- **NVIDIA Isaac Sim** — digital-twin simulation of robots
-- Taught robotics courses at Handong Global University (2023)
+**Embedded & Connectivity**
+
+![BLE](https://img.shields.io/badge/Bluetooth_LE-0082FC?style=flat-square&logo=bluetooth&logoColor=white)
+![RS-485](https://img.shields.io/badge/RS--485-555555?style=flat-square)
+![LVGL](https://img.shields.io/badge/LVGL-343839?style=flat-square)
+![Camera/Video](https://img.shields.io/badge/Camera_%26_Video-555555?style=flat-square)
+![Audio](https://img.shields.io/badge/Voice_%26_Audio-555555?style=flat-square)
+
+**AI & Robotics**
+
+![ROS](https://img.shields.io/badge/ROS_%2F_ROS2-22314E?style=flat-square&logo=ros&logoColor=white)
+![LLM](https://img.shields.io/badge/LLM_%2F_STT_%2F_TTS-412991?style=flat-square)
+![Isaac Sim](https://img.shields.io/badge/Isaac_Sim-76B900?style=flat-square&logo=nvidia&logoColor=white)
+![MAVLink](https://img.shields.io/badge/MAVLink-555555?style=flat-square)
+
+**Tools**
+
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
+
+## 🔭 What I do
+
+- **Smart-home devices** — Android- and Linux-based home devices that connect to apartment home networks
+- **Firmware** — MCU and embedded Linux firmware, wired/BLE communication, camera and display
+- **Voice AI** — self-hosted speech recognition, TTS and LLM services for devices
+- **Production & field support** — variant builds, test automation, issue reproduction and on-site tuning
+
+## 🤖 Previously — Robotics
+- Outdoor autonomous robot & fleet management (OpenRMF)
+- Education robots — Jetson Nano / Raspberry Pi, ROS → ROS2, Nav2 with LiDAR
+- Drone — camera-based gesture recognition, real-time streaming
+- Disinfection & service robots — indoor autonomous navigation
+- Digital-twin simulation with NVIDIA Isaac Sim
 
 ## 📫 Contact
 - 🏢 Work: `lolddohaja@seronics.co.kr`
